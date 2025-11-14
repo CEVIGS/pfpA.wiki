@@ -1,3 +1,4 @@
 Welcome to the pfpA wiki!
 
-We are planning to migrate the README here
+This is the usage manual for the pfpA(utomation) tool. 
+Start [here]()
