@@ -1,5 +1,12 @@
+> [!WARNING]
+> [CEVIGS does **NOT** provide any warranty or liability for how you use this code!](https://github.com/CEVIGS/pfpA/blob/main/LICENSE); 
+>
+> Use at your own risk!
+> 
+> ###### if you find bugs in the software do feel free to use [the issue tracker](https://github.com/CEVIGS/pfpA/issues)
+
 0. make a github account
-1. Copy this repository (NOT FORK)
+1. Use [this repository](https://github.com/CEVIGS/pfpA) as a template. (NOT FORK)
 > [!NOTE]
 > It is recommended to set the visibility to private
 
@@ -15,16 +22,16 @@
 4. Click `new repository secret`
 <img width="891" height="684" alt="image" src="https://github.com/user-attachments/assets/22812d48-91a5-45a7-b5d1-7b7bd4a992c8" />
 
-5. Set it like so (`KEGSCRAPER_USERNAME` = your email without `@kegs.org.uk`. e.g. jdoe_a16)
-<img width="939" height="514" alt="image" src="https://github.com/user-attachments/assets/6b82ebc2-9a2a-48f3-94cd-38e521c31517" />
+5. Set it like so (`USER` = your email without `@kegs.org.uk`. e.g. jdoe_a16)
+<img width="1089" height="556" alt="image" src="https://github.com/user-attachments/assets/45f6dbb3-46ed-485c-bba7-d7733733fa35" />
 
 6. Then click add secret
 
 7. Click `new repository secret` again
 
-8. Set the value `KEGSCRAPER_SECRET` to your KEGS email password. This is required for the script to be able to log in.
+8. Set the value `PASS` to your KEGS email password. This is required for the script to be able to log in.
 
-<img width="904" height="470" alt="image" src="https://github.com/user-attachments/assets/75445b1d-2239-42c8-9e5f-5c0f2ad546e2" />
+<img width="1076" height="582" alt="image" src="https://github.com/user-attachments/assets/fc68e8f1-b26e-4c20-847b-d4c05be54c3a" />
 
 9. Click add secret
 
@@ -39,10 +46,9 @@
 
 <img width="942" height="519" alt="image" src="https://github.com/user-attachments/assets/92f4da2b-6ad1-40b8-8b25-40fba5011256" />
 
-13. It will take about 3-5 minutes. When it's done, it should give a green checkmark as the status (you may need to reload the page) - note that this does not necessarily mean that the pfp change has actually been successful.
+13. It will take a few minutes. When it's done, it should give a green checkmark as the status (you may need to reload the page) - note that this does not necessarily mean that the pfp change has actually been successful.
 
 14. To view check it has actually worked, open the result.jpg file and make sure it shows the myaccount.microsoft.com webpage with the new pfp.
-
 
 Put your pfp images in the `pfps/` directory and one will be randomly picked each day.
 
