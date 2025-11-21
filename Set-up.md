@@ -7,10 +7,20 @@
 
 0. make a github account
 1. Use [this repository](https://github.com/CEVIGS/pfpA) as a template. (NOT FORK)
-> [!NOTE]
-> It is recommended to set the visibility to private
-
 ![](https://github.com/user-attachments/assets/6eeb5ec0-2bf8-4894-91b2-78c80e485677)
+
+---
+
+<img width="726" height="308" alt="image" src="https://github.com/user-attachments/assets/67306489-d94b-463b-8a0c-0be7e4a0095a" />
+
+---
+It is recommended to set the visibility to private:
+
+<img width="1257" height="839" alt="image" src="https://github.com/user-attachments/assets/9a13059e-846c-4b2e-a909-7b3d580c004f" />
+
+---
+
+<img width="891" height="443" alt="image" src="https://github.com/user-attachments/assets/30826bc4-c37f-47f1-8189-93b8a4202e1d" />
 
 2. Go to settings
 
