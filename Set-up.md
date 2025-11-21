@@ -27,7 +27,9 @@ It is recommended to set the visibility to private:
 <img width="1243" height="881" alt="image" src="https://github.com/user-attachments/assets/fbe628ca-a562-4002-a1eb-ced407227914" />
 
 3. goto secrets and variables/actions
-<img width="1250" height="881" alt="image" src="https://github.com/user-attachments/assets/fd60f070-fefd-4303-8969-dc61fb206869" />
+
+<img width="1696" height="935" alt="image" src="https://github.com/user-attachments/assets/35260cc4-73a5-41ea-b7a3-09eff984142d" />
+
 
 4. Click `new repository secret`
 <img width="891" height="684" alt="image" src="https://github.com/user-attachments/assets/22812d48-91a5-45a7-b5d1-7b7bd4a992c8" />
